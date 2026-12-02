@@ -1,29 +1,43 @@
-# games
+# Best Games from 2004 to 2024 (Vue 3 + Vite)
 
-This template should help get you started developing with Vue 3 in Vite.
+![Vue.js](https://img.shields.io/badge/-Vue_3-4FC08D?style=flat-square&logo=vue.js&logoColor=white)
+![Vite](https://img.shields.io/badge/-Vite-646CFF?style=flat-square&logo=vite&logoColor=white)
+![JavaScript](https://img.shields.io/badge/-JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
 
-## Recommended IDE Setup
+A **Vue 3 + Vite** web application showcasing notable and best games from **2004 to 2024**.
 
-[VSCode](https://code.visualstudio.com/) + [Volar](https://marketplace.visualstudio.com/items?itemName=Vue.volar) (and disable Vetur).
+---
 
-## Customize configuration
+## 🛠️ Tech Stack
 
-See [Vite Configuration Reference](https://vitejs.dev/config/).
+- **Framework:** Vue 3 (`^3.4.29`)
+- **Build Tool:** Vite (`^5.3.1`)
+- **Language:** JavaScript (ES Modules)
 
-## Project Setup
+---
 
-```sh
+## 🚀 Getting Started
+
+### Prerequisites
+- Node.js (v18+ recommended)
+
+### Installation & Development
+
+```bash
+# Clone the repository
+git clone https://github.com/Mightycgm/best-game-from-2004-to-2024-using-vue-js.git
+cd best-game-from-2004-to-2024-using-vue-js
+
+# Install dependencies
 npm install
-```
 
-### Compile and Hot-Reload for Development
-
-```sh
+# Start development server with hot-reload
 npm run dev
 ```
 
-### Compile and Minify for Production
+### Build for Production
 
-```sh
+```bash
 npm run build
+npm run preview
 ```
